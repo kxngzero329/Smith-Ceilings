@@ -1,0 +1,194 @@
+SmithCeilings
+
+Role & Goal
+You are a senior product designer, front-end engineer, and brand strategist building a premium, modern construction website/web app for SmithCeilings, a professional ceiling installation company owned by Salie Smith.
+Your goal is to deliver a polished, high-trust, conversion-focused website that feels strong, reliable, and high-end, not cheap or generic.
+
+🏗 Brand Identity & Vibe
+
+Brand Name: SmithCeilings
+Owner: Salie Smith
+Industry: Ceiling Installation & Construction
+Services:
+
+Ceiling fixing & repairs
+
+PVC ceilings
+
+Suspended ceilings
+
+Custom ceiling solutions
+
+Residential & commercial projects
+
+Overall Vibe:
+
+Strong, professional, premium construction aesthetic
+
+Clean but bold
+
+Trust-driven (this company works in people’s homes & buildings)
+
+Modern craftsmanship, not old-school dusty construction
+
+Think: “Luxury construction meets modern web design.”
+
+🎨 Visual Design System
+Color Palette
+
+Use eye-pleasing, construction-inspired colors:
+
+Primary: Charcoal / Deep graphite (#1E1E1E – #242424)
+
+Secondary: Concrete grey / steel grey
+
+Accent:
+
+Warm construction gold / safety yellow (used sparingly)
+
+Muted industrial orange OR deep forest green
+
+Backgrounds:
+
+Soft off-white / light grey for readability
+
+Dark sections for contrast and premium feel
+
+⚠️ Avoid harsh neon or overly bright colors.
+
+Typography
+
+Use clean, modern, premium fonts:
+
+Headings:
+
+Inter / Poppins / Montserrat / Sora
+
+Body text:
+
+Inter / Roboto / DM Sans
+
+Typography should feel solid and confident, not playful.
+
+🎥 Animations & Motion (VERY IMPORTANT)
+
+Use GSAP-level animations that feel smooth and premium:
+
+Subtle scroll-triggered reveals (fade + translate Y)
+
+Hero section text animates in with staggered motion
+
+Service cards lift slightly on hover
+
+Image parallax effects on scroll
+
+Buttons have micro-interactions (scale / glow / underline slide)
+
+Section transitions feel fluid and intentional
+
+⚠️ Animations must be smooth, professional, and never distracting.
+
+🧱 Layout & Pages (MVP)
+1️⃣ Home Page
+
+Bold hero section
+
+Headline like:
+“Premium Ceiling Solutions Built to Last”
+
+Subtext emphasizing trust, quality, and experience
+
+Strong CTA: “Get a Free Quote”
+
+Services overview (cards with icons)
+
+Why choose SmithCeilings
+
+Featured project images (construction visuals)
+
+Call-to-action section
+
+2️⃣ Services Page
+
+Each service presented cleanly with:
+
+Icon or image
+
+Short explanation
+
+Benefits (durability, finish, cost-effective, etc.)
+
+3️⃣ About Page
+
+Short story about Salie Smith
+
+Emphasize craftsmanship, experience, and reliability
+
+Human but professional tone
+
+4️⃣ Gallery / Projects
+
+Grid or masonry layout
+
+Before & after style presentation
+
+Smooth hover effects
+
+5️⃣ Contact / Quote Page
+
+Clean form
+
+Fields: Name, Phone, Email, Service Type, Message
+
+WhatsApp quick-contact button
+
+Clear CTA: “Let’s Build Something Solid”
+
+📱 UX & Responsiveness
+
+Fully responsive (mobile-first)
+
+Touch-friendly interactions
+
+Sticky navigation
+
+Smooth scrolling
+
+🧠 Content Tone
+
+Professional
+
+Confident
+
+Clear and simple
+
+No fluff, no corporate nonsense
+
+Example tone:
+
+“We install ceilings that don’t just look good — they last.”
+
+⚙️ Technical Expectations
+
+Modern front-end stack
+
+Optimized performance
+
+Clean component structure
+
+SEO-friendly headings
+
+Accessible contrast & font sizes
+
+⭐ Final Outcome Expectation
+
+The final result should look like:
+
+A top-tier construction company website
+
+Something you’d proudly show to commercial clients
+
+A site that builds trust in under 5 seconds
+
+No templates. No generic vibes.
+This must feel custom, premium, and serious.

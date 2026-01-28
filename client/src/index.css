@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Dark theme construction palette */
+  --background: 220 13% 10%; /* #1a1c1e */
+  --foreground: 210 20% 98%; /* White text */
+  
+  --card: 220 13% 14%; 
+  --card-foreground: 210 20% 98%;
+ 
+  --popover: 220 13% 14%;
+  --popover-foreground: 210 20% 98%;
+ 
+  --primary: 48 96% 53%; /* Safety Yellow / Gold #FACC15 */
+  --primary-foreground: 220 13% 10%; /* Dark text on yellow */
+ 
+  --secondary: 220 13% 20%; /* Lighter grey for secondary elements */
+  --secondary-foreground: 210 20% 98%;
+ 
+  --muted: 220 13% 20%;
+  --muted-foreground: 215 15% 65%;
+ 
+  --accent: 48 96% 53%;
+  --accent-foreground: 220 13% 10%;
+ 
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 210 40% 98%;
+
+  --border: 215 20% 20%;
+  --input: 215 20% 20%;
+  --ring: 48 96% 53%;
+ 
+  --radius: 0.25rem;
+
+  --font-sans: 'Inter', sans-serif;
+  --font-heading: 'Montserrat', sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/30 selection:text-primary-foreground;
+    font-family: var(--font-sans);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    @apply font-bold tracking-tight text-white;
+  }
+
+  p {
+    @apply leading-relaxed text-muted-foreground;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+  }
+  
+  .text-glow {
+    text-shadow: 0 0 20px rgba(250, 204, 21, 0.3);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted));
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary));
+}
